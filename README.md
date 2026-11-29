@@ -28,4 +28,4 @@ The data are not included. Each day's script names its source, and the blog post
 
 ## Licence
 
-[TODO: choose a licence, e.g. MIT for the code]
+CC0
