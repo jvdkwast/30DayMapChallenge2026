@@ -1,0 +1,828 @@
+{
+ "type": "FeatureCollection",
+ "name": "ancient_water_systems_highlights",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qasabeh Gonabad (Kariz-e Kay Khosrow)",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Razavi Khorasan",
+    "start_year": -350,
+    "date_label": "3rd-4th c. BCE (ICOMOS); tradition: Achaemenid",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "BCE",
+    "age_years": 2376
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.65444,
+     34.29
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat of Baladeh",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "South Khorasan (Ferdows)",
+    "start_year": 1600,
+    "date_label": "c. 1600 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1500 CE +",
+    "age_years": 426
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.37367,
+     34.13552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat of Zarch",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Yazd",
+    "start_year": 1250,
+    "date_label": "1200-1300 CE (ICOMOS); popularly claimed ~3000 yrs",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1000-1499 CE",
+    "age_years": 776
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.36913,
+     31.90741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hasan Abad-e Moshir Qanat",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Yazd (Mehriz)",
+    "start_year": 1400,
+    "date_label": "c. 1400 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1000-1499 CE",
+    "age_years": 626
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4127,
+     31.58248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ebrahim Abad Qanat",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Markazi",
+    "start_year": 1100,
+    "date_label": "1000-1200 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1000-1499 CE",
+    "age_years": 926
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.02528,
+     34.09417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat of Vazvan",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Isfahan",
+    "start_year": 1200,
+    "date_label": "c. 1200 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1000-1499 CE",
+    "age_years": 826
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.17827,
+     33.43174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mozd Abad Qanat",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Isfahan (Meymeh)",
+    "start_year": 600,
+    "date_label": "c. 600 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1-999 CE",
+    "age_years": 1426
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.60067,
+     33.25908
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat of the Moon (Mah)",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Isfahan (Ardestan)",
+    "start_year": 578,
+    "date_label": "possibly 578 CE (ICOMOS); two-level qanat",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1-999 CE",
+    "age_years": 1448
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.375,
+     33.37917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat of Gowhariz",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Kerman (Jupar)",
+    "start_year": 600,
+    "date_label": "c. 600 CE (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1-999 CE",
+    "age_years": 1426
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.11419,
+     30.04399
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghasem Abad Qanat",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Kerman (Bam)",
+    "start_year": 1915,
+    "date_label": "~100 years old at nomination (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1500 CE +",
+    "age_years": 111
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.39889,
+     29.09028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Akbar Abad Qanat",
+    "local_type": "qanat",
+    "country": "Iran",
+    "region": "Kerman (Bam)",
+    "start_year": 1915,
+    "date_label": "~100 years old at nomination (ICOMOS)",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (2016)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1506 (map table + ICOMOS evaluation)",
+    "era": "1500 CE +",
+    "age_years": 111
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.39861,
+     29.08944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Falaj Al-Khatmeen",
+    "local_type": "falaj",
+    "country": "Oman",
+    "region": "Ad Dakhiliyah (Nizwa)",
+    "start_year": 500,
+    "date_label": "system often dated from c. 500 CE; individual dates uncertain",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2006)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1207 nomination (coordinates)",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.67578,
+     22.93764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Falaj Al-Malki",
+    "local_type": "falaj",
+    "country": "Oman",
+    "region": "Ad Dakhiliyah (Izki)",
+    "start_year": 500,
+    "date_label": "system often dated from c. 500 CE; individual dates uncertain",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2006)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1207 nomination (coordinates)",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.77656,
+     22.73953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Falaj Daris",
+    "local_type": "falaj",
+    "country": "Oman",
+    "region": "Ad Dakhiliyah (Nizwa)",
+    "start_year": 500,
+    "date_label": "system often dated from c. 500 CE; individual dates uncertain",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2006)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1207 nomination (coordinates)",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.53606,
+     22.99889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Falaj Al-Jeela",
+    "local_type": "falaj",
+    "country": "Oman",
+    "region": "Ash Sharqiyah (Sur)",
+    "start_year": 500,
+    "date_label": "system often dated from c. 500 CE; individual dates uncertain",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2006)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1207 nomination (coordinates)",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.17392,
+     22.78775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Falaj Al-Muyassar",
+    "local_type": "falaj",
+    "country": "Oman",
+    "region": "Al Batinah (Rustaq)",
+    "start_year": 500,
+    "date_label": "system often dated from c. 500 CE; individual dates uncertain",
+    "date_certainty": "low",
+    "status": "UNESCO World Heritage (2006)",
+    "coord_precision": "official",
+    "source": "UNESCO WHC 1207 nomination (coordinates)",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.466,
+     23.35228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hili 15 falaj",
+    "local_type": "falaj",
+    "country": "United Arab Emirates",
+    "region": "Al Ain",
+    "start_year": -1000,
+    "date_label": "Iron Age II, 1000-600 BCE; among the oldest known",
+    "date_certainty": "medium",
+    "status": "UNESCO World Heritage (Cultural Sites of Al Ain, 2011)",
+    "coord_precision": "approx. (site area)",
+    "source": "UNESCO WHC 1343 ICOMOS evaluation; Abu Dhabi DCT",
+    "era": "BCE",
+    "age_years": 3026
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.794,
+     24.288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Foggara of Tamentit",
+    "local_type": "foggara",
+    "country": "Algeria",
+    "region": "Adrar (Touat)",
+    "start_year": 1050,
+    "date_label": "tradition: first foggara of the Touat, c. 11th c. CE",
+    "date_certainty": "low",
+    "status": "in use",
+    "coord_precision": "approx. (oasis)",
+    "source": "Remini & Achour 2008; IGRAC field report; Ramsar RIS DZ1061",
+    "era": "1000-1499 CE",
+    "age_years": 976
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.26778,
+     27.76722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Foggaras of Timimoun",
+    "local_type": "foggara",
+    "country": "Algeria",
+    "region": "Timimoun (Gourara)",
+    "start_year": 1000,
+    "date_label": "Touat-Gourara foggaras dug over >10 centuries",
+    "date_certainty": "low",
+    "status": "in use",
+    "coord_precision": "approx. (oasis)",
+    "source": "Remini & Achour 2016 (Larhyss J. 26)",
+    "era": "1000-1499 CE",
+    "age_years": 1026
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.24,
+     29.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Foggaras of Aoulef",
+    "local_type": "foggara",
+    "country": "Algeria",
+    "region": "Tidikelt",
+    "start_year": null,
+    "date_label": "undated; branched gallery network",
+    "date_certainty": "unknown",
+    "status": "in use",
+    "coord_precision": "approx. (oasis)",
+    "source": "Remini et al. (Univ. Blida thesis)",
+    "era": "unknown",
+    "age_years": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.08,
+     26.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khettaras of Fezna-Jorf-Hannabou",
+    "local_type": "khettara",
+    "country": "Morocco",
+    "region": "Tafilalet (Errachidia)",
+    "start_year": 1375,
+    "date_label": "Tafilalet khettara network begun late 14th c.",
+    "date_certainty": "medium",
+    "status": "partly in use",
+    "coord_precision": "approx. (town)",
+    "source": "waterhistory.org (Lightfoot); Built Heritage 2022",
+    "era": "1000-1499 CE",
+    "age_years": 651
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.40139,
+     31.49028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanats of Ayn Manawir",
+    "local_type": "qanat",
+    "country": "Egypt",
+    "region": "Kharga Oasis",
+    "start_year": -450,
+    "date_label": "qanat MQ4 built mid-5th c. BCE (Achaemenid)",
+    "date_certainty": "high",
+    "status": "archaeological",
+    "coord_precision": "approx. (site area)",
+    "source": "Wuttmann, Gonon & Thiers 2000 (IFAO); Iran Gazetteer UCLA",
+    "era": "BCE",
+    "age_years": 2476
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.68,
+     24.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Persian qanat of Kition (Larnaca)",
+    "local_type": "qanat",
+    "country": "Cyprus",
+    "region": "Larnaca",
+    "start_year": -400,
+    "date_label": "classical period, 480-300 BCE; reused into Venetian times",
+    "date_certainty": "medium",
+    "status": "archaeological",
+    "coord_precision": "approx. (city)",
+    "source": "HYDRIA project: Larnaca case study",
+    "era": "BCE",
+    "age_years": 2426
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.63,
+     34.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Raschpëtzer Qanat",
+    "local_type": "qanat (Roman)",
+    "country": "Luxembourg",
+    "region": "Walferdange",
+    "start_year": 140,
+    "date_label": "Gallo-Roman, c. 130-150 CE; used ~120 years",
+    "date_certainty": "high",
+    "status": "archaeological / visitable",
+    "coord_precision": "official (Wikipedia)",
+    "source": "Wikipedia; Atlas Obscura (wood dated ~140 CE); Visit Luxembourg",
+    "era": "1-999 CE",
+    "age_years": 1886
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.14273,
+     49.66896
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanat Gesuitico Alto, Palermo",
+    "local_type": "qanat",
+    "country": "Italy",
+    "region": "Sicily",
+    "start_year": 1200,
+    "date_label": "dating debated: 12th-13th c. vs 16th c. (re)construction",
+    "date_certainty": "low",
+    "status": "visitable",
+    "coord_precision": "site entrance",
+    "source": "showcaves.com; Balarm; Corrao et al. 2021 (ISPRS)",
+    "era": "1000-1499 CE",
+    "age_years": 826
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.323079,
+     38.105636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Viaje de agua de Amaniel, Madrid",
+    "local_type": "viaje de agua",
+    "country": "Spain",
+    "region": "Madrid",
+    "start_year": 1613,
+    "date_label": "ordered by Philip III, managed from 1613; Madrid's qanat tradition goes back to the 9th c.",
+    "date_certainty": "high",
+    "status": "partly preserved",
+    "coord_precision": "approx. (Arca Vieja, Dehesa de la Villa)",
+    "source": "Ayuntamiento de Madrid; esMadrid",
+    "era": "1500 CE +",
+    "age_years": 413
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7155,
+     40.4645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Puquios of Nasca (Cantalloc)",
+    "local_type": "puquio",
+    "country": "Peru",
+    "region": "Ica (Nazca)",
+    "start_year": 500,
+    "date_label": "Middle Nasca, c. 500 CE (contested)",
+    "date_certainty": "low",
+    "status": "in use",
+    "coord_precision": "official (Wikipedia)",
+    "source": "Wikipedia; Schreiber & Lancho Rojas 1995; Clarkson & Dorn 1995",
+    "era": "1-999 CE",
+    "age_years": 1526
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.91028,
+     -14.82667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Socavones of Pica-Matilla",
+    "local_type": "socavón (filtration gallery)",
+    "country": "Chile",
+    "region": "Tarapacá",
+    "start_year": 1650,
+    "date_label": "mid-17th c.; 24 galleries mapped",
+    "date_certainty": "medium",
+    "status": "mostly abandoned",
+    "coord_precision": "approx. (town)",
+    "source": "Lictevout et al. 2020 (Andean Geology); WAMU-NET",
+    "era": "1500 CE +",
+    "age_years": 376
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.33,
+     -20.49
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Galerías filtrantes of Tehuacán",
+    "local_type": "galería filtrante",
+    "country": "Mexico",
+    "region": "Puebla",
+    "start_year": 1850,
+    "date_label": "mostly 19th-20th c. (early-colonial origin questioned)",
+    "date_certainty": "medium",
+    "status": "in use",
+    "coord_precision": "approx. (valley)",
+    "source": "Palerm-Viqueira (dialnet); Granados-Sánchez et al. 2005",
+    "era": "1500 CE +",
+    "age_years": 176
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.39,
+     18.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Turpan karez",
+    "local_type": "karez",
+    "country": "China",
+    "region": "Xinjiang (Turpan)",
+    "start_year": 1430,
+    "date_label": "oldest radiocarbon-dated >600 yrs; one well ~577 yrs; >1,100 karez",
+    "date_certainty": "medium",
+    "status": "UNESCO Tentative List (2008)",
+    "coord_precision": "approx. (Wikipedia)",
+    "source": "Wikipedia; UNESCO TL 5347; Remote Sens. 2022/2023",
+    "era": "1000-1499 CE",
+    "age_years": 596
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     89.398,
+     42.873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kahriz of Ordubad",
+    "local_type": "kahriz",
+    "country": "Azerbaijan",
+    "region": "Nakhchivan",
+    "start_year": null,
+    "date_label": "medieval town water supply; date not established",
+    "date_certainty": "unknown",
+    "status": "partly in use",
+    "coord_precision": "approx. (town)",
+    "source": "Guliyev & Gambarova (civilica); MNTV/ICESCO",
+    "era": "unknown",
+    "age_years": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.02778,
+     38.90806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karez of Balochistan (Quetta region)",
+    "local_type": "karez",
+    "country": "Pakistan",
+    "region": "Balochistan",
+    "start_year": null,
+    "date_label": "centuries old; >1,000 functional; 935 in PCRWR inventory",
+    "date_certainty": "unknown",
+    "status": "UNESCO Tentative List (6110)",
+    "coord_precision": "approx. (region)",
+    "source": "UNESCO TL 6110; PCRWR / UNESCO IHP-WINS",
+    "era": "unknown",
+    "age_years": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     67.01,
+     30.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karez of Ghazni",
+    "local_type": "kariz",
+    "country": "Afghanistan",
+    "region": "Ghazni",
+    "start_year": null,
+    "date_label": "undated; ~1,500 karez in the province",
+    "date_certainty": "unknown",
+    "status": "in use / threatened",
+    "coord_precision": "approx. (region)",
+    "source": "Dawn / AFP",
+    "era": "unknown",
+    "age_years": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.42,
+     33.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qanats of the Erbil Plain",
+    "local_type": "kahriz",
+    "country": "Iraq",
+    "region": "Kurdistan Region",
+    "start_year": null,
+    "date_label": "undated; mapped from CORONA imagery",
+    "date_certainty": "unknown",
+    "status": "mostly abandoned",
+    "coord_precision": "approx. (region)",
+    "source": "Soroush et al. 2020 (Remote Sensing 12:500)",
+    "era": "unknown",
+    "age_years": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.01,
+     36.19
+    ]
+   }
+  }
+ ]
+}
