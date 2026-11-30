@@ -1,6 +1,6 @@
 # #30DayMapChallenge 2026 – Hans van der Kwast
 
-Code for my 30 maps of the #30DayMapChallenge 2026, made with QGIS 4.4. The story behind every map, and how it was made, is in the blog post on [qwast-gis.com](https://qwast-gis.com).
+Code for my 30 maps of the #30DayMapChallenge 2026, made with QGIS 4.4. The story behind every map, and how it was made, is in the blog post on [qwast-gis.com](https://www.qwast-gis.com/l/30daymapchallenge-2026/).
 
 This year I worked with Claude (Anthropic) on ideas, scripts and the finishing touches of the posters. The maps were made in QGIS; the posters were composed from the QGIS exports with Python (Pillow).
 
